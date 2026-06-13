@@ -11,8 +11,8 @@
     "wrangler": "wrangler pages dev ./public"
   },
   "dependencies": {
-    "@remix-run/cloudflare": "^1.12.0",
-    "@remix-run/cloudflare-pages": "^1.12.0",
+    "@remix-run/cloudflare": "^2.17.4",
+    "@remix-run/cloudflare-pages": "^2.17.4",
     "@remix-run/react": "^1.12.0",
     "@types/seedrandom": "^3.0.4",
     "cross-env": "^7.0.3",
@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^3.18.0",
-    "@remix-run/dev": "^1.12.0",
+    "@remix-run/dev": "^2.17.4",
     "@remix-run/eslint-config": "^1.12.0",
     "@types/react": "^18.0.25",
     "@types/react-dom": "^18.0.8",
